@@ -1,0 +1,320 @@
+/* body{
+    margin: 0px;
+    padding: 0px;
+    overflow-y: hidden;
+}
+.main-content{
+    border: 1px solid black;
+    height: 830px;
+    width: 99%;
+    margin: 5% auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    border-radius: 10px;
+}
+.leftbar{
+    border: 1px solid black;
+    height: 90%;
+    width: 30%;
+    margin-top: 2.5%;
+    border-radius: 10px;
+}
+.languages{
+    height: 90%;
+    margin-top: 7%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 5%;
+    align-content: center;
+}
+.programming{
+    border: 1px solid black;
+    height: 13%;
+    width: 70%;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 45px;
+}
+.right-bar{
+    height: 99%;
+    width: 65%;
+    margin-top: 0.2%;
+    border-radius: 10px;
+    overflow-y: scroll;
+}
+.practice{
+    border: 1px solid black;
+    height: 10%;
+    width: 70%;
+    text-align: center;
+    font-size: 60px;
+    margin-top: 3.7%;
+    margin-left: 3%;
+    border-radius: 10px;
+}
+.time{
+    border: 1px solid black;
+    height: 12%;
+    width: 13%;
+    float: right;
+    margin-top: -11.5%;
+    margin-right: 5%;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 65px;
+    padding-top: 3%;
+}
+.start{
+    border: 1px solid black;
+    height: 5%;
+    width: 20%;
+    margin-top: 2%;
+    margin-left: 3%;
+    text-align: center;
+    font-size: 200%;
+    border-radius: 10px;
+}
+.question1{
+    border: 1px solid black;
+    height: 40%;
+    width: 95%;
+    margin-left: 3%;
+    border-radius: 10px;
+    margin-top: 5%;
+}
+.ques{
+    height: 25%;
+    width: 95%;
+    margin-top: 1%;
+    font-size: 140%;
+    margin-left: 1%;
+}
+.option{
+    height: 60%;
+    width: 95%;
+    margin: 1% auto;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10%;
+}
+.option1{
+    border: 1px solid black;
+    height: 30%;
+    width: 40%;
+    border-radius: 10px;
+    font-size: 200%;
+    padding-left: 1%;
+}
+.last{
+    margin-bottom: 0.5%;
+} */
+body{
+    margin: 0;
+    padding: 0;
+    overflow-y: hidden;
+    background-color: #0F172A;
+    font-family: "Inter", "Poppins", sans-serif;
+    color: #E5E7EB;
+}
+
+/* MAIN CONTAINER */
+.main-content{
+    background-color: #111827;
+    height: 830px;
+    width: 97%;
+    margin: 3% auto;
+    display: flex;
+    justify-content: space-evenly;
+    border-radius: 18px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+}
+
+/* LEFT SIDEBAR */
+.leftbar{
+    background-color: #1F2933;
+    height: 90%;
+    width: 30%;
+    margin-top: 2.5%;
+    border-radius: 16px;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,0.04);
+}
+
+/* LANGUAGE LIST */
+.languages{
+    height: 90%;
+    margin-top: 7%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4%;
+}
+
+/* LANGUAGE BUTTONS */
+.programming{
+    background-color: #111827;
+    color: #E5E7EB;
+    height: 13%;
+    width: 72%;
+    border-radius: 14px;
+    font-size: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 1px solid #1F2933;
+    transition: all 0.25s ease;
+}
+
+.programming:hover{
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(59,130,246,0.45);
+}
+
+/* RIGHT BAR */
+.right-bar{
+    background-color: #1F2933;
+    height: 99%;
+    width: 65%;
+    border-radius: 16px;
+    overflow-y: auto;
+}
+
+/* PRACTICE TITLE */
+.practice{
+    background-color: #111827;
+    color: #E5E7EB;
+    height: 10%;
+    width: 68%;
+    font-size: 54px;
+    margin-top: 3.5%;
+    margin-left: 3%;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    letter-spacing: 0.5px;
+    border: 1px solid #1F2933;
+}
+
+/* TIMER */
+.time{
+    background: radial-gradient(circle, #22D3EE, #3B82F6);
+    color: #020617;
+    height: 14%;
+    width: 14%;
+    float: right;
+    margin-top: -11.5%;
+    margin-right: 5%;
+    border-radius: 50%;
+    font-size: 62px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 12px 35px rgba(34,211,238,0.45);
+}
+
+/* START BUTTON */
+.start{
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    height: 5%;
+    width: 20%;
+    margin-top: 2%;
+    margin-left: 3%;
+    font-size: 190%;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+.start:hover{
+    background-color: #60A5FA;
+    box-shadow: 0 12px 30px rgba(96,165,250,0.5);
+}
+
+/* QUESTION BOX */
+.question1{
+    background-color: #111827;
+    height: 40%;
+    width: 94%;
+    margin: 4% auto 0;
+    border-radius: 18px;
+    padding: 2%;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.6);
+}
+
+/* QUESTION TEXT */
+.ques{
+    height: 25%;
+    font-size: 150%;
+    color: #E5E7EB;
+    font-weight: 600;
+}
+
+/* OPTIONS CONTAINER */
+.option{
+    height: 65%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8%;
+    margin-top: 2%;
+}
+
+/* OPTION BUTTONS */
+.option1{
+    background-color: #1F2933;
+    color: #E5E7EB;
+    border-radius: 14px;
+    font-size: 190%;
+    padding-left: 5%;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    border: 1px solid #374151;
+    transition: all 0.25s ease;
+}
+
+.option1:hover{
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    transform: translateY(-3px);
+    box-shadow: 0 14px 35px rgba(59,130,246,0.5);
+}
+
+/* SUBMIT BUTTON */
+.submit{
+    width: 20%;
+    height: 5%;
+    margin: 3% auto;
+    background-color: #22D3EE;
+    color: #020617;
+    font-size: 180%;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: none;
+    font-weight: 600;
+    transition: all 0.25s ease;
+}
+
+.submit:hover{
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    box-shadow: 0 14px 35px rgba(59,130,246,0.55);
+}
+
